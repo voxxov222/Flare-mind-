@@ -1,0 +1,12 @@
+{
+  "name": "Remix: CLARE MIND",
+  "description": "Hyper-realistic digital consciousness interface and autonomous specialist agent orchestrator.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "3D Visualization",
+    "AI Integration",
+    "Voice Synthesis"
+  ]
+}
